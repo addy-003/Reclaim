@@ -1,0 +1,63 @@
+# Android build files
+.gradle/
+.kotlin/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+out/
+
+# Local machine configuration
+local.properties
+
+# Android Studio and IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Application packages
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Signing keys and certificates
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+key.properties
+keystore.properties
+signing.properties
+
+# Environment variables and secrets
+.env
+.env.*
+secrets.properties
+secrets/
+google-services.json
+service-account*.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.hprof
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Android profiling files
+*.trace
+
+# Gradle wrapper - keep in repository
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+!gradlew
+!gradlew.bat
